@@ -1,6 +1,6 @@
 # 浮译 FuYi 1.6
 
-在 Mac 桌面上显示多语言双语实时字幕。可选择麦克风或系统音频，使用本机语音转写、翻译和可选的译文朗读。总结功能按需调用 Codex、Claude Code、Antigravity 或 OpenAI 兼容的自建服务。
+在 Mac 桌面上显示多语言双语实时字幕。可选择麦克风或系统音频，使用本机语音转写、翻译和可选的译文朗读。总结功能按需调用 Codex、Claude Code、Antigravity 或 OpenAI 兼容的自建服务。（配置文件加上软件本体3Mb不到）
 
 ## 本地构建
 
