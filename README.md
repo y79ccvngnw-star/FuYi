@@ -71,4 +71,4 @@ open ./浮译.app
 - Presets.swift、Summary.swift、Attribution.swift、Vault.swift 管理自定义方案、服务调用、尾注与钥匙串。
 - Tests/Test.swift 使用独立的临时偏好测试配置迁移、可选档位、命令行参数和手动选择保持、目录解析、权限状态、缓存失效和手动刷新。测试不录音、不发起模型请求。
 ## 其他
-- 本应用只保留同声传译功能，后续可能在AI总结里面加上输入框进行提问或扩写、延展等功能，需要翻译打开这个链接https://translate.google.com/?sl=auto&tl=zh-CN&op=translate
+- 本应用只保留同声传译功能，后续可能在AI总结里面加上输入框进行提问或扩写、延展等功能，需要文本翻译打开这个链接https://translate.google.com/?sl=auto&tl=zh-CN&op=translate
